@@ -1,144 +1,129 @@
-<!-- ===================== HEADER ===================== --><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:142B45,100:263F59&height=230&section=header&text=Mahmoud%20Abdul%20Moniem&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20SOFTWARE%20ENGINEER&descSize=16&descAlignY=58&descColor=AFC3D8&animation=fadeIn" /><a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=91B7DC&center=true&vCenter=true&width=650&lines=Building+Production+Web+Applications;PHP+%7C+Laravel+%7C+CakePHP;Backend+Engineering+%26+Modern+Frontend;Turning+Complex+Requirements+Into+Software" alt="Typing SVG" />
-</a><br/><a href="https://github.com/MahmoudMn3m21">
-<img src="https://img.shields.io/badge/GitHub-MahmoudMn3m21-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/mahmoud-abdulmoniem/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:mahmoudmn3m007@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a><br/><br/>
+<!-- ===================== HEADER ===================== --><div align="center"><img width="100%" height="160" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=160&section=header&text=MAHMOUD%20ABDUL%20MONIEM&fontSize=34&fontColor=E8EDF5&fontAlignY=42&desc=FULL%20STACK%20SOFTWARE%20ENGINEER&descSize=13&descAlignY=65&descColor=91A4BC" /><br/>Building reliable applications. Solving real-world problems.
 
-<img src="https://komarev.com/ghpvc/?username=MahmoudMn3m21&style=flat-square&color=52799F&label=PROFILE+VIEWS" /></div>---
+"GitHub" (https://github.com/MahmoudMn3m21) · "LinkedIn" (https://www.linkedin.com/in/mahmoud-abdulmoniem/) · "Email" (mailto:mahmoudmn3m007@gmail.com) · "Portfolio Projects" (#featured-projects)
 
-<!-- ===================== ABOUT ===================== -->👨‍💻 About Me
+<br/></div>---
 
-I'm Mahmoud Abdul Moniem, a Full Stack Software Engineer based in Cairo, Egypt, with 3+ years of experience building web applications.
+About
 
-I specialize in PHP-based development, backend engineering, database design, and modern frontend implementation.
+I'm Mahmoud Abdul Moniem, a Full Stack Software Engineer based in Cairo, Egypt, with 3+ years of experience in software development.
 
-I enjoy turning complex business requirements into reliable, maintainable software — from database architecture and backend logic to responsive user interfaces.
+I build production web applications, develop backend systems, implement complex business logic, and create responsive frontend experiences.
 
-- 💼 Currently working on enterprise web applications.
-- ⚙️ Backend: PHP, Laravel, CakePHP.
-- 🎨 Frontend: Vue.js, Livewire, Blade.
-- 🗄️ Database: MySQL and relational database design.
-- 🔌 API development and integration.
-- 🤝 Code reviews, technical collaboration, and development support.
-- 📍 Cairo, Egypt.
+My approach combines practical problem-solving, maintainable code, and attention to the complete application lifecycle.
+
+- Currently working on enterprise web applications.
+- Backend development with PHP, Laravel, and CakePHP.
+- Frontend development with Vue.js, Livewire, and Blade.
+- Database design, MySQL, and REST API development.
+- Code reviews and cross-functional technical collaboration.
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->🛠️ Technologies & Tools
+Tech Stack
+
+Backend
+
+"PHP" (https://img.shields.io/badge/PHP-0B1220?style=flat-square&logo=php&logoColor=8892BF)
+"Laravel" (https://img.shields.io/badge/Laravel-0B1220?style=flat-square&logo=laravel&logoColor=FF2D20)
+"CakePHP" (https://img.shields.io/badge/CakePHP-0B1220?style=flat-square&logo=cakephp&logoColor=D33C43)
+"MySQL" (https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=4479A1)
+
+Frontend
+
+"JavaScript" (https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E)
+"Vue.js" (https://img.shields.io/badge/Vue.js-0B1220?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+"Livewire" (https://img.shields.io/badge/Livewire-0B1220?style=flat-square&logo=livewire&logoColor=FB70A9)
+"Blade" (https://img.shields.io/badge/Blade-0B1220?style=flat-square&logo=laravel&logoColor=FF2D20)
+"HTML5" (https://img.shields.io/badge/HTML5-0B1220?style=flat-square&logo=html5&logoColor=E34F26)
+"CSS3" (https://img.shields.io/badge/CSS3-0B1220?style=flat-square&logo=css3&logoColor=1572B6)
+"Tailwind CSS" (https://img.shields.io/badge/Tailwind-0B1220?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+Tools
+
+"Git" (https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032)
+"GitHub" (https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=FFFFFF)
+"Postman" (https://img.shields.io/badge/Postman-0B1220?style=flat-square&logo=postman&logoColor=FF6C37)
+"Figma" (https://img.shields.io/badge/Figma-0B1220?style=flat-square&logo=figma&logoColor=F24E1E)
+"Cursor" (https://img.shields.io/badge/Cursor-0B1220?style=flat-square&logo=cursor&logoColor=FFFFFF)
+
+---
+
+What I Do
 
 Backend Engineering
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql" height="48" />
-<img src="https://img.shields.io/badge/CakePHP-BB1111?style=for-the-badge&logo=cakephp&logoColor=white" height="28" />
-</div>Frontend Engineering
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=js,vue,html,css,bootstrap,tailwind" height="48" />
-<img src="https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white" />
-</div>Development Tools
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode" height="48" />
-<img src="https://img.shields.io/badge/Cursor-1E1E1E?style=for-the-badge&logo=cursor&logoColor=white" />
-</div>---
-
-<!-- ===================== WHAT I DO ===================== -->💡 What I Do
-
-<table>
-<tr>
-<td width="50%" valign="top">⚙️ Backend Development
-
-- Building scalable web applications.
-- Designing relational databases.
-- Implementing complex business rules.
-- Developing RESTful APIs.
+- Application architecture and business logic.
+- Database design and optimization.
+- REST API development and integration.
 - Authentication and authorization.
-- Application performance optimization.
+- Performance improvements and debugging.
 
-</td>
-<td width="50%" valign="top">🎨 Frontend Development
+Frontend Engineering
 
-- Responsive web interfaces.
+- Responsive user interfaces.
 - Component-based development.
-- API integration.
-- Form validation and state management.
-- Admin dashboards.
-- UI implementation from Figma designs.
+- API integration and state management.
+- Form validation and user experience.
+- Figma-to-code implementation.
 
-</td>
-</tr>
-</table>---
+---
 
-<!-- ===================== PROJECTS ===================== -->🚀 Featured Projects
+Featured Projects
 
-01 — Al Rashed Safety
+01 / Al Rashed Safety
 
-Full Stack Development | Freelance | Production
+Full Stack Development · Freelance · Production
 
-A complete bilingual corporate website and content management system, developed from client requirements through implementation and production deployment.
+A bilingual corporate website and content management system developed from client requirements through implementation and production deployment.
 
-Key Contributions
+Highlights
 
-- Designed and implemented the website interface.
-- Developed Arabic and English experiences.
-- Built a custom administration dashboard.
-- Implemented dynamic content management.
-- Delivered the application to production.
+- Custom website implementation.
+- Arabic and English support.
+- Administrative dashboard.
+- Dynamic content management.
+- Production deployment.
 
-Technology Stack
+Built with: PHP · Laravel · MySQL · Livewire
 
-"Laravel" "PHP" "MySQL" "Livewire" "JavaScript" "HTML" "CSS"
+"Visit Website →" (https://alrashed-safety.com)
 
-<div align="center"><a href="https://alrashed-safety.com">
-<img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-263F59?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a></div>02 — VANTA
+---
 
-Personal Project | E-commerce Platform
+02 / VANTA
 
-A modern fashion e-commerce platform focused on distinctive visual identity, clean implementation, responsive layouts, and smooth user experiences.
+Personal Project · E-commerce
 
-Key Focus Areas
+A modern fashion e-commerce platform focused on visual identity, clean architecture, and responsive shopping experiences.
 
-- Laravel-based application architecture.
-- Custom fashion storefront.
-- Admin dashboard.
-- Responsive frontend implementation.
-- Interactive animations and transitions.
-- Consistent design system.
+Highlights
 
-Technology Stack
+- Custom storefront experience.
+- E-commerce application architecture.
+- Administrative dashboard.
+- Responsive user interfaces.
+- Interactive animations.
 
-"Laravel" "PHP" "Blade" "Tailwind CSS" "JavaScript" "GSAP"
+Built with: PHP · Laravel · Blade · Tailwind CSS · JavaScript · GSAP
 
-<div align="center"><a href="https://github.com/MahmoudMn3m21/VANTA">
-<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-263F59?style=for-the-badge&logo=github&logoColor=white" />
-</a></div>---
+"Explore Repository →" (https://github.com/MahmoudMn3m21/VANTA)
 
-<!-- ===================== GITHUB STATS ===================== -->📊 GitHub Analytics
+---
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=MahmoudMn3m21&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" /><img width="49%" src="https://streak-stats.demolab.com?user=MahmoudMn3m21&theme=github-dark-blue&hide_border=true" /><br/><br/>
+GitHub Activity
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmoudMn3m21&layout=compact&theme=github_dark&hide_border=true&langs_count=8" /><br/><br/>
+<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=MahmoudMn3m21&show_icons=true&theme=transparent&hide_border=true&title_color=91A4BC&text_color=C9D1D9&icon_color=91A4BC&rank_icon=github" /><br/><img width="100%" src="https://streak-stats.demolab.com?user=MahmoudMn3m21&theme=transparent&hide_border=true&ring=91A4BC&fire=91A4BC&currStreakLabel=91A4BC" /></div>---
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MahmoudMn3m21&theme=github-compact&hide_border=true&area=true" /></div>---
+Contact
 
-<!-- ===================== CONNECT ===================== -->🤝 Let's Connect
+Interested in software engineering, backend development, or collaborating on interesting projects?
 
-I'm always open to connecting with developers, discussing engineering challenges, and exploring interesting software opportunities.
+<div align="center">""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=91A4BC)" (https://www.linkedin.com/in/mahmoud-abdulmoniem/)
+""Email" (https://img.shields.io/badge/Email-Get%20in%20Touch-0B1220?style=for-the-badge&logo=gmail&logoColor=91A4BC)" (mailto:mahmoudmn3m007@gmail.com)
 
-<div align="center"><a href="https://www.linkedin.com/in/mahmoud-abdulmoniem/">
-<img src="https://img.shields.io/badge/LinkedIn-Mahmoud%20Abdul%20Moniem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a><a href="mailto:mahmoudmn3m007@gmail.com">
-<img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a><br/><br/>
+<br/><br/>
 
-Building. Learning. Improving.
+Designing. Developing. Delivering.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:263F59,50:142B45,100:080D18&height=110&section=footer" /></div>
+</div>
