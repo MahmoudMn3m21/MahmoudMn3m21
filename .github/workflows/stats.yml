@@ -1,0 +1,83 @@
+name: Update activity card
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate card
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+
+          login = os.environ["LOGIN"]
+          query = """query($l:String!){user(login:$l){
+           repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){totalCount nodes{stargazerCount languages(first:10){edges{size node{name color}}}}}
+           contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}}}}"""
+          req = urllib.request.Request("https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"l": login}}).encode(),
+              headers={"Authorization": "bearer " + os.environ["TOKEN"]})
+          user = json.load(urllib.request.urlopen(req))["data"]["user"]
+
+          repos = user["repositories"]
+          cal = user["contributionsCollection"]["contributionCalendar"]
+          stars = sum(r["stargazerCount"] for r in repos["nodes"])
+          weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in cal["weeks"]]
+          langs = {}
+          for r in repos["nodes"]:
+              for e in r["languages"]["edges"]:
+                  n = e["node"]["name"]
+                  size, color = langs.get(n, (0, e["node"]["color"] or "#94A3B8"))
+                  langs[n] = (size + e["size"], color)
+          top = sorted(langs.items(), key=lambda i: -i[1][0])[:5]
+          total = sum(v[0] for _, v in top) or 1
+
+          def text(x, y, s, size, fill, extra=""):
+              return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {extra}>{s}</text>'
+
+          out = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">',
+           '<style>text{font-family:ui-monospace,Menlo,Consolas,monospace}.b{animation:g 1s ease-out both;transform-box:fill-box;transform-origin:bottom}@keyframes g{from{transform:scaleY(0)}}</style>',
+           '<rect x="1" y="1" width="898" height="358" rx="18" fill="#070B14" stroke="#1E293B" stroke-width="1.5"/>']
+          for i, (value, label, color) in enumerate([(cal["totalContributions"], "CONTRIBUTIONS / YEAR", "#22D3EE"),
+                  (repos["totalCount"], "PUBLIC REPOS", "#8B5CF6"), (stars, "STARS", "#F472B6")]):
+              x = 150 + i * 300
+              out.append(text(x, 62, value, 38, color, 'text-anchor="middle" font-weight="700"'))
+              out.append(text(x, 88, label, 12, "#94A3B8", 'text-anchor="middle" letter-spacing="2"'))
+
+          peak = max(weeks) or 1
+          step = 828 / len(weeks)
+          for i, v in enumerate(weeks):
+              h = 4 + 86 * v / peak
+              out.append(f'<rect class="b" style="animation-delay:{i*0.02:.2f}s" x="{36+i*step:.1f}" y="{210-h:.1f}" width="{step-4:.1f}" height="{h:.1f}" rx="3" fill="{"#8B5CF6" if v else "#1E293B"}"/>')
+          out.append(text(36, 240, "WEEKLY ACTIVITY", 12, "#64748B", 'letter-spacing="2"'))
+
+          x = 36
+          for name, (size, color) in top:
+              w = 828 * size / total
+              out.append(f'<rect x="{x:.1f}" y="268" width="{w:.1f}" height="12" fill="{color}"/>')
+              x += w
+          for i, (name, (size, color)) in enumerate(top):
+              lx = 36 + i * 168
+              out.append(f'<circle cx="{lx+5}" cy="318" r="5" fill="{color}"/>')
+              out.append(text(lx + 18, 323, f"{name} {100*size/total:.0f}%", 14, "#F1F5F9"))
+          out.append("</svg>")
+          os.makedirs("assets", exist_ok=True)
+          open("assets/activity.svg", "w").write("\n".join(out))
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity.svg
+          git diff --cached --quiet || (git commit -m "Update activity card" && git push)
