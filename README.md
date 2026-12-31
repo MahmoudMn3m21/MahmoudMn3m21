@@ -1,129 +1,129 @@
-<!-- ===================== HEADER ===================== --><div align="center"><img width="100%" height="160" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=160&section=header&text=MAHMOUD%20ABDUL%20MONIEM&fontSize=34&fontColor=E8EDF5&fontAlignY=42&desc=FULL%20STACK%20SOFTWARE%20ENGINEER&descSize=13&descAlignY=65&descColor=91A4BC" /><br/>Building reliable applications. Solving real-world problems.
 
-"GitHub" (https://github.com/MahmoudMn3m21) · "LinkedIn" (https://www.linkedin.com/in/mahmoud-abdulmoniem/) · "Email" (mailto:mahmoudmn3m007@gmail.com) · "Portfolio Projects" (#featured-projects)
+<div align="center">
 
-<br/></div>---
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=180&text=MAHMOUD%20ABDUL%20MONIEM&fontSize=34&fontColor=E8EDF5&fontAlignY=42&desc=FULL%20STACK%20SOFTWARE%20ENGINEER&descSize=13&descAlignY=65&descColor=91A4BC" />
 
-About
+<br/>
 
-I'm Mahmoud Abdul Moniem, a Full Stack Software Engineer based in Cairo, Egypt, with 3+ years of experience in software development.
+### Engineering practical solutions for real-world problems.
 
-I build production web applications, develop backend systems, implement complex business logic, and create responsive frontend experiences.
+[LinkedIn](https://www.linkedin.com/in/mahmoud-abdulmoniem/) &nbsp; / &nbsp; [Email](mailto:mahmoudmn3m007@gmail.com) &nbsp; / &nbsp; [GitHub](https://github.com/MahmoudMn3m21)
 
-My approach combines practical problem-solving, maintainable code, and attention to the complete application lifecycle.
+<br/>
 
-- Currently working on enterprise web applications.
-- Backend development with PHP, Laravel, and CakePHP.
-- Frontend development with Vue.js, Livewire, and Blade.
-- Database design, MySQL, and REST API development.
-- Code reviews and cross-functional technical collaboration.
+</div>
 
 ---
 
-Tech Stack
+## 01. About Me
 
-Backend
+I'm **Mahmoud Abdul Moniem**, a Full Stack Software Engineer based in Cairo, Egypt, with 3+ years of experience building web applications.
 
-"PHP" (https://img.shields.io/badge/PHP-0B1220?style=flat-square&logo=php&logoColor=8892BF)
-"Laravel" (https://img.shields.io/badge/Laravel-0B1220?style=flat-square&logo=laravel&logoColor=FF2D20)
-"CakePHP" (https://img.shields.io/badge/CakePHP-0B1220?style=flat-square&logo=cakephp&logoColor=D33C43)
-"MySQL" (https://img.shields.io/badge/MySQL-0B1220?style=flat-square&logo=mysql&logoColor=4479A1)
+I work across backend and frontend development, transforming business requirements into reliable, maintainable software.
 
-Frontend
+My engineering focus includes:
 
-"JavaScript" (https://img.shields.io/badge/JavaScript-0B1220?style=flat-square&logo=javascript&logoColor=F7DF1E)
-"Vue.js" (https://img.shields.io/badge/Vue.js-0B1220?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
-"Livewire" (https://img.shields.io/badge/Livewire-0B1220?style=flat-square&logo=livewire&logoColor=FB70A9)
-"Blade" (https://img.shields.io/badge/Blade-0B1220?style=flat-square&logo=laravel&logoColor=FF2D20)
-"HTML5" (https://img.shields.io/badge/HTML5-0B1220?style=flat-square&logo=html5&logoColor=E34F26)
-"CSS3" (https://img.shields.io/badge/CSS3-0B1220?style=flat-square&logo=css3&logoColor=1572B6)
-"Tailwind CSS" (https://img.shields.io/badge/Tailwind-0B1220?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-
-Tools
-
-"Git" (https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032)
-"GitHub" (https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=FFFFFF)
-"Postman" (https://img.shields.io/badge/Postman-0B1220?style=flat-square&logo=postman&logoColor=FF6C37)
-"Figma" (https://img.shields.io/badge/Figma-0B1220?style=flat-square&logo=figma&logoColor=F24E1E)
-"Cursor" (https://img.shields.io/badge/Cursor-0B1220?style=flat-square&logo=cursor&logoColor=FFFFFF)
+- Backend architecture and complex business logic.
+- Production web applications using PHP, Laravel, and CakePHP.
+- Modern frontend development with Vue.js, Livewire, and Blade.
+- Relational database design and REST API development.
+- Code reviews, technical collaboration, and implementation support.
 
 ---
 
-What I Do
+## 02. Technical Expertise
 
-Backend Engineering
+**BACKEND**
 
-- Application architecture and business logic.
-- Database design and optimization.
-- REST API development and integration.
-- Authentication and authorization.
-- Performance improvements and debugging.
+![PHP](https://img.shields.io/badge/PHP-101820?style=flat-square&logo=php&logoColor=8892BF)
+![Laravel](https://img.shields.io/badge/Laravel-101820?style=flat-square&logo=laravel&logoColor=FF2D20)
+![CakePHP](https://img.shields.io/badge/CakePHP-101820?style=flat-square&logo=cakephp&logoColor=D33C43)
+![MySQL](https://img.shields.io/badge/MySQL-101820?style=flat-square&logo=mysql&logoColor=4479A1)
 
-Frontend Engineering
+**FRONTEND**
 
-- Responsive user interfaces.
-- Component-based development.
-- API integration and state management.
-- Form validation and user experience.
-- Figma-to-code implementation.
+![JavaScript](https://img.shields.io/badge/JavaScript-101820?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Vue.js](https://img.shields.io/badge/Vue.js-101820?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Livewire](https://img.shields.io/badge/Livewire-101820?style=flat-square&logo=livewire&logoColor=FB70A9)
+![Blade](https://img.shields.io/badge/Blade-101820?style=flat-square&logo=laravel&logoColor=FF2D20)
+![HTML5](https://img.shields.io/badge/HTML5-101820?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-101820?style=flat-square&logo=css3&logoColor=1572B6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-101820?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**TOOLS**
+
+![Git](https://img.shields.io/badge/Git-101820?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-101820?style=flat-square&logo=github&logoColor=FFFFFF)
+![Postman](https://img.shields.io/badge/Postman-101820?style=flat-square&logo=postman&logoColor=FF6C37)
+![Figma](https://img.shields.io/badge/Figma-101820?style=flat-square&logo=figma&logoColor=F24E1E)
+![Cursor](https://img.shields.io/badge/Cursor-101820?style=flat-square&logo=cursor&logoColor=FFFFFF)
 
 ---
 
-Featured Projects
+## 03. Selected Work
 
-01 / Al Rashed Safety
+### 01 / AL RASHED SAFETY
 
-Full Stack Development · Freelance · Production
+**Freelance Project · Full Stack Development · Production**
 
-A bilingual corporate website and content management system developed from client requirements through implementation and production deployment.
+A bilingual corporate website and content management system, developed from client requirements through implementation and production deployment.
 
-Highlights
+**Scope of Work**
 
-- Custom website implementation.
-- Arabic and English support.
-- Administrative dashboard.
+- Website design and frontend implementation.
+- Arabic and English experiences.
+- Custom administration dashboard.
 - Dynamic content management.
 - Production deployment.
 
-Built with: PHP · Laravel · MySQL · Livewire
+**Technology:** `Laravel` `PHP` `MySQL` `Livewire`
 
-"Visit Website →" (https://alrashed-safety.com)
+[VISIT LIVE WEBSITE ↗](https://alrashed-safety.com)
 
 ---
 
-02 / VANTA
+### 02 / VANTA
 
-Personal Project · E-commerce
+**Personal Project · E-commerce Platform**
 
-A modern fashion e-commerce platform focused on visual identity, clean architecture, and responsive shopping experiences.
+A modern fashion e-commerce platform built around a distinctive visual identity, responsive shopping experiences, and maintainable application architecture.
 
-Highlights
+**Focus Areas**
 
-- Custom storefront experience.
+- Custom fashion storefront.
 - E-commerce application architecture.
 - Administrative dashboard.
 - Responsive user interfaces.
-- Interactive animations.
+- Interactive animations and transitions.
 
-Built with: PHP · Laravel · Blade · Tailwind CSS · JavaScript · GSAP
+**Technology:** `Laravel` `PHP` `Blade` `Tailwind CSS` `JavaScript` `GSAP`
 
-"Explore Repository →" (https://github.com/MahmoudMn3m21/VANTA)
+[EXPLORE SOURCE CODE ↗](https://github.com/MahmoudMn3m21/VANTA)
 
 ---
 
-GitHub Activity
+## 04. GitHub Activity
 
-<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=MahmoudMn3m21&show_icons=true&theme=transparent&hide_border=true&title_color=91A4BC&text_color=C9D1D9&icon_color=91A4BC&rank_icon=github" /><br/><img width="100%" src="https://streak-stats.demolab.com?user=MahmoudMn3m21&theme=transparent&hide_border=true&ring=91A4BC&fire=91A4BC&currStreakLabel=91A4BC" /></div>---
+<div align="center">
 
-Contact
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=MahmoudMn3m21&show_icons=true&hide_border=true&bg_color=0B1220&title_color=91A4BC&text_color=C9D1D9&icon_color=91A4BC&rank_icon=github" />
 
-Interested in software engineering, backend development, or collaborating on interesting projects?
+</div>
 
-<div align="center">""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=91A4BC)" (https://www.linkedin.com/in/mahmoud-abdulmoniem/)
-""Email" (https://img.shields.io/badge/Email-Get%20in%20Touch-0B1220?style=for-the-badge&logo=gmail&logoColor=91A4BC)" (mailto:mahmoudmn3m007@gmail.com)
+---
 
-<br/><br/>
+## 05. Let's Connect
 
-Designing. Developing. Delivering.
+I'm interested in software engineering, backend development, building useful products, and collaborating on challenging projects.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-101820?style=for-the-badge&logo=linkedin&logoColor=91A4BC)](https://www.linkedin.com/in/mahmoud-abdulmoniem/)
+[![Email](https://img.shields.io/badge/EMAIL-101820?style=for-the-badge&logo=gmail&logoColor=91A4BC)](mailto:mahmoudmn3m007@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/MahmoudMn3m21)
+
+<br/>
+
+**MADE WITH PURPOSE. BUILT TO LAST.**
 
 </div>
