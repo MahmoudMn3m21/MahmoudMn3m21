@@ -31,7 +31,7 @@
 ## ✦ GitHub Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=MahmoudMn3m21&show_icons=true&hide_border=true&bg_color=070B14&title_color=22D3EE&text_color=CBD5E1&icon_color=8B5CF6&rank_icon=github" alt="GitHub stats" />
+<img width="100%" src="./assets/activity.svg" alt="GitHub activity" />
 </p>
 
 ## ✦ Let's Connect
